@@ -1,2 +1,1 @@
-# hs-notes
-some hardware security notes
+# Hardware Security Learning Notes
